@@ -1,0 +1,81 @@
+.work-page {
+  min-height: 100vh;
+  background: #0a0909;
+  color: #c0c0c0;
+  font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
+  padding-bottom: 100px;
+}
+
+.work-content {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.work-heading {
+  font-size: clamp(24px, 2.8vw, 30px);
+  font-weight: 590;
+  color: #4e4848;
+  margin: 130px 0 20px;
+}
+
+.work-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.work-card-link {
+  display: block;
+  border: 2px solid #252525;
+  border-radius: clamp(14px, 3vw, 40px);
+  overflow: hidden;
+}
+
+.work-card-image {
+  width: 100%;
+  aspect-ratio: 1360 / 602;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.work-card-link:hover .work-card-image {
+  transform: scale(1.015);
+}
+
+.work-see-more {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(10px, 2vw, 4px) clamp(20px, 4vw, 10px);
+  margin: clamp(30px, 5.1vw, 40px) auto 0;
+  min-width: 100px;
+  border-radius: 20px;
+  border: 2px solid #4e4848;
+  background: transparent;
+  color: #4e4848;
+  font-size: clamp(16px, 1.6vw, 15px);
+  font-weight: 410;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+@media (max-width: 600px) {
+  .work-see-more {
+    padding: 2px 6px;
+    font-size: 10px;
+    min-width: 70px;
+  }
+}
+.work-see-more:hover {
+  border-color: #c0c0c0;
+  color: #c0c0c0;
+}
+
+@media (max-width: 900px) {
+  .work-heading {
+    margin-top: 80px;
+  }
+}

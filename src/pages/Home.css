@@ -1,0 +1,159 @@
+.home-page {
+  position: relative;
+  min-height: 100vh;
+  color: #c0c0c0;
+  font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
+  padding-bottom: 100px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.home-hero {
+  text-align: center;
+  margin-top: clamp(30px, 12vw, 268px);
+  padding: 0 20px;
+}
+
+.home-hero-name {
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 590;
+  margin: 0 0 12px;
+  color: #c0c0c0;
+}
+
+.home-hero-title {
+  font-size: clamp(18px, 2.8vw, 40px);
+  font-weight: 490;
+  color: #4e4848;
+  margin: 0;
+  text-align: center;
+}
+
+.home-works {
+  margin-top: clamp(30px, 10vw, 135px);
+  padding: 0 40px;
+}
+
+.home-section-heading {
+  font-size: clamp(24px, 2.8vw, 30px);
+  font-weight: 590;
+  color: #4e4848;
+  margin: 0 0 20px;
+  text-align: left;
+}
+
+.home-works-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+@media (max-width: 800px) {
+  .home-works-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home-work-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.home-work-image {
+  width: 100%;
+  aspect-ratio: 660 / 469;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+  transition: transform 0.4s ease;
+  background: #1a1a1a;
+}
+
+.home-work-card:hover .home-work-image {
+  transform: scale(1.02);
+}
+
+.home-work-title {
+  font-size: clamp(20px, 2.2vw, 25px);
+  font-weight: 400;
+  margin: 20px 0 17px;
+  color: #c0c0c0;
+}
+
+.home-work-subtitle {
+  font-size: clamp(15px, 1.6vw, 20px);
+  font-weight: 380;
+  color: #4e4848;
+  margin: 0;
+}
+
+.home-pill-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding: clamp(10px, 2vw, 4px) clamp(20px, 4vw, 10px);
+  margin: clamp(30px, 5.1vw, 44px) auto 0;
+  min-width: 100px;
+  border-radius: 20px;
+  border: 2px solid #4e4848;
+  background: transparent;
+  color: #4e4848;
+  font-size: clamp(16px, 1.6vw, 15px);
+  font-weight: 410;
+  cursor: pointer;
+  transition: border-color 0.3s ease, color 0.3s ease;
+  font-family: inherit;
+}
+
+@media (max-width: 600px) {
+  .home-pill-btn {
+    padding: 2px 6px;
+    font-size: 10px;
+    min-width: 70px;
+  }
+}
+
+.home-pill-btn:hover {
+  border-color: #c0c0c0;
+  color: #c0c0c0;
+}
+
+.home-expertise {
+  margin-top: clamp(50px, 11.5vw, 166px);
+  padding: 0 40px;
+}
+
+.home-expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 40px;
+  row-gap: 42px;
+}
+
+@media (max-width: 800px) {
+  .home-expertise-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home-expertise-title {
+  font-size: clamp(20px, 2.2vw, 25px);
+  font-weight: 400;
+  color: #c0c0c0;
+  margin: 0 0 17px;
+}
+
+.home-expertise-desc {
+  font-size: clamp(15px, 1.6vw, 20px);
+  font-weight: 380;
+  color: #4e4848;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.home-contact-section {
+  margin-top: clamp(50px, 17.8vw, 160px);
+  padding: 0 20px;
+}
