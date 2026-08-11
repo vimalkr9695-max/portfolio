@@ -18,12 +18,13 @@
 }
 
 .portrait {
-  width: 100%;
-  max-width: 660px;
-  aspect-ratio: 660 / 680;
+  flex: 1 1 340px;
+  min-width: 0;
+  max-width: 620px;
+  max-height: 680px;
+  aspect-ratio: 620 / 680;
   object-fit: cover;
   border-radius: 20px;
-  flex-shrink: 0;
 }
 
 .intro-text {
